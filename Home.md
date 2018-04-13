@@ -2,4 +2,4 @@ Welcome to the testWiki wiki!
 
 # Content
 
-none
+[topic](/Topic-1)
